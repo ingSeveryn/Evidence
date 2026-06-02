@@ -1,0 +1,18 @@
+C:\Users\User\Desktop\Projekt ke zk\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Projekt ke zk\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Projekt ke zk\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.AssemblyInfo.cs
+C:\Users\User\Desktop\Projekt ke zk\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.AssemblyInfo.cs
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\bin\Debug\net8.0\EvidencePojisteni.exe
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\bin\Debug\net8.0\EvidencePojisteni.deps.json
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\bin\Debug\net8.0\EvidencePojisteni.runtimeconfig.json
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\bin\Debug\net8.0\EvidencePojisteni.dll
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\bin\Debug\net8.0\EvidencePojisteni.pdb
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.dll
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\refint\EvidencePojisteni.dll
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.pdb
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\EvidencePojisteni.genruntimeconfig.cache
+C:\Users\User\Desktop\projekt_UP\2.6\KZkouzce\EvidencePojisteni\obj\Debug\net8.0\ref\EvidencePojisteni.dll
