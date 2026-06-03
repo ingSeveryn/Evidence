@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.AssemblyInfo.cs
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\bin\Debug\net8.0\Evidencepojisteni.exe
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\bin\Debug\net8.0\Evidencepojisteni.deps.json
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\bin\Debug\net8.0\Evidencepojisteni.runtimeconfig.json
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\bin\Debug\net8.0\Evidencepojisteni.dll
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\bin\Debug\net8.0\Evidencepojisteni.pdb
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.dll
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\refint\Evidencepojisteni.dll
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.pdb
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\Evidencepojisteni.genruntimeconfig.cache
+C:\Users\User\Desktop\2-6zk\Evidencepojisteni\obj\Debug\net8.0\ref\Evidencepojisteni.dll

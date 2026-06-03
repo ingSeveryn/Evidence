@@ -1,13 +1,13 @@
-﻿using EvidencePojisteni;
-
-namespace EvidencePojisteni
+﻿namespace EvidencePojistenych
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            UzivatelskeRozhrani ui = new UzivatelskeRozhrani();  // Vytvoření instance uživatelského rozhraní
-            ui.Spust(); 
+            Console.Title = "Evidence pojištěných";   
+
+            UzivatelskeRozhrani ui = new();      // Vytvoření instance uživatelského rozhraní
+            ui.Spust();
         }
     }
 }

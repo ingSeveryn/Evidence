@@ -1,18 +1,23 @@
-﻿
-using System;
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
 
-namespace EvidencePojisteni
+namespace EvidencePojistenych
 {
-    public class Pojisteny      //třída pro pojisteny  má vlastnosti.
+    public class Pojisteny
     {
-        public string Jmeno { get; set; }     // vlastnost pro jmeno pojistenyho
-        public string Prijmeni { get; set; }  // vlastnost pro prijmeni pojistenyho
+        private static int dalsiId = 1;
+
+        public int Id { get; }                     // Unikátní identifikátor pro každého pojištěného viz níže, který se automaticky zvyšuje s každým novým pojištěným
+        public string Jmeno { get; set; }
+        public string Prijmeni { get; set; }
         public int Vek { get; set; }
         public string Telefon { get; set; }
 
-        public Pojisteny(string jmeno, string prijmeni, int vek, string telefon)    // konstruktor
-
+        public Pojisteny(string jmeno, string prijmeni, int vek, string telefon)    // Konstruktor, který přijímá jméno, příjmení, věk a telefonní číslo a zároveň přiřazuje unikátní ID
         {
+            Id = dalsiId++;
+
             Jmeno = jmeno;
             Prijmeni = prijmeni;
             Vek = vek;
@@ -21,7 +26,8 @@ namespace EvidencePojisteni
 
         public override string ToString()
         {
-            return $"{Jmeno,-15} {Prijmeni,-15} {Vek,-5} {Telefon}";
+            return $"{Id,-5} {Jmeno,-15} {Prijmeni,-15} {Vek,-5} {Telefon}";
         }
     }
 }
+
